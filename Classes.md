@@ -12,4 +12,4 @@ Subcultures:
 - Funk
 - Metal
 - Geek (with pride)
-- Glam rock (or something, can be replaced)
+- Glam rock (can be replaced by country or something)
