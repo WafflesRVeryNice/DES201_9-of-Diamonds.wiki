@@ -8,7 +8,7 @@ Mary Maya is the faculty head of telepathy at the Scottish Society for Paranorma
 
 Mary has brown skin, brown eyes, and medium-length curly black hair. She typically wears a blouse, a tie, a waistcoat, an above-knee skirt, and flat shoes.
 
-She is outgoing and kind, but dislikes others interfering with her work and tends to become stressed often.
+She is outgoing and kind, but is used to working alone often in the library, and so dislikes others interfering with her work. 
 
 
 
