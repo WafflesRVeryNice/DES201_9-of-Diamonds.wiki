@@ -1,6 +1,6 @@
 ### Isobel Lyall
 
-<img width="2410" height="3224" alt="cryptozoologistcropped" src="https://github.com/user-attachments/assets/a3626a55-888c-49d8-bb9d-fd2ac43a6ed2" />
+
 
 ### Class Lore
 
