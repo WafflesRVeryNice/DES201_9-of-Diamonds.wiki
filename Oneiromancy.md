@@ -1,4 +1,4 @@
-### Character (name)
+### Conrad Somner
 
 ### Class Lore
 
