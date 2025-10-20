@@ -7,6 +7,7 @@ Conrad Somner initially worked for the SSPR as a security guard with a tendency 
 Conrad is not the most sociable and is somewhat struggling to adjust to his new role within the faculty of oneiromancy, though he is self-assured and keen to put his oneiromantic abilities to good use.
 
 
+
 **Skills and Abilities**
 * Oneiromancy
 * Sleepwalking
