@@ -8,4 +8,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;- [Reincarnation and Mediumship](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Reincarnation-and-Mediumship)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;- [Oniromancy](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Oneiromancy)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;- [Ethical Spirit Hacking](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Ethical-Spirit-Hacking)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;- [Exorcism](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Exorcism)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;- [Cryptozoology](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Cryptozoology)<br>
