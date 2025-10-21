@@ -94,26 +94,42 @@ Category | Ethical Spirit Hacking Facility Member
 May Dalin
 --
  
-  |  
+<br>  
 <img width="150" height="300" alt="undefined" src="https://github.com/user-attachments/assets/811b6c57-54da-4db2-8279-342f4e09d8a3" />
-
+<br> 
 Gender | Female
+<br> 
 Species | Human
+<br> 
 Status | Alive
+<br> 
 Personal Details
+<br> 
 Born | 23/10/1949
+<br> 
 Died | N/A
+<br> 
 Age | 21
+<br> 
 Height | 5’7 or 170cms
+<br> 
 Hair | Black
+<br> 
 Eyes | Brown
+<br> 
 Occupation | SSPR Ethical Spirit Hacking member
+<br> 
 Parents | Jack and Sandra Dalin
+<br> 
 Spouse | Currently N/A
+<br> 
   |  
 Personality Types
+<br> 
 Alignment | Lawful Neutral
+<br> 
 MBTI | INTJ
+<br> 
 Enneagram | 5w4 513
  
   |  
