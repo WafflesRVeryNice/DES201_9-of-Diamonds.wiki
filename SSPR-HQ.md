@@ -32,6 +32,11 @@ Each Faculty has its own internal politics and petty rivalries. They  do not alw
 
 Faculties are based at a university or major cultural institution,  conducting SSPR missions by night while juggling regular academic or  curatorial activities (as students or staff) by day. While the  leadership of Faculties tend to be scholars, this is not invariably the  case. Often other staff - IT, janitors, security, librarians - are more  influential and Gifted. As psi abilities tend to fade with age, it is  often students who are the most active Gifted members of the SSPR. Small  towns and villages usually have at least one member inducted into the  SSPR, ready to call for aid from a Faculty should the need arise.
 
+
+## Facilities
+
+The SSPR's work (excluding field investigations) is typically carried out within their office spaces, library, and archives within the institution.
+
 ## Notable Personnel
 
 * [Mary Maya](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Telepathy)
