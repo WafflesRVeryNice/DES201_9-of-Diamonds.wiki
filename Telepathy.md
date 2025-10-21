@@ -23,7 +23,7 @@ Mairi Maya is the faculty head of telepathy at the Scottish Society for Paranorm
 
 ### Personality
 
-Mairi is outgoing, cheerful, and kind, but she is used to working alone in the library and dislikes others interfering with her work. She tends to hide away in her section of the SSPR's office space while researching cases. She tries not to get involved in rivalries between faculties, as she firmly believes everyone is working towards the same goals and should collaborate. However, being a telepath has given her fierce loyalty to the faculty of telepathy. She will not stand for what she sees as unfair criticism of it. People tend to become nervous around Mairi, out of fear that she can hear what they are thinking. She denies that she eavesdrops on people's thoughts, but in truth she does it to pass the time when she's bored.
+Mairi is outgoing, cheerful, and usually kind, but she is used to working alone in the library and dislikes others interfering with her work, so she tends to hide away in her section of the SSPR's office space while researching cases. She tries not to get involved in rivalries between faculties, as she firmly believes everyone is working towards the same goals and should collaborate. However, being a telepath has given her fierce loyalty to the faculty of telepathy. She will not stand for what she sees as unfair criticism of it. People tend to become nervous around Mairi, out of fear that she can hear what they are thinking. She denies that she eavesdrops on people's thoughts, but in truth, she does it to pass the time when she's bored, and to collect information on those she has grudges against on the off chance that it comes in useful later.
 
 ### Appearance
 
