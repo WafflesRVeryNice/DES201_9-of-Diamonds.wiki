@@ -4,16 +4,16 @@
 <img width="187" height="250" alt="cryptozoologistcropped" src="https://github.com/user-attachments/assets/7a64ec85-42ff-4d7d-8f0d-d09a96941632" />
 
 
-Gender | Female
-Species | Human
-Status | Alive
-Personal Details
-Born | 21/01/1943
-Age | 27
-Height | 5'8" or 180cms
-Hair | Brown
-Eyes | Grey
-Occupation | Faculty Head of Cryptozoology at SSPR
+Gender | Female <br>
+Species | Human <br>
+Status | Alive <br>
+Personal Details <br>
+Born | 21/01/1943 <br>
+Age | 27 <br>
+Height | 5'8" or 180cms <br>
+Hair | Brown <br>
+Eyes | Grey <br>
+Occupation | Faculty Head of Cryptozoology at SSPR <br>
 
 
 ### Class Lore
