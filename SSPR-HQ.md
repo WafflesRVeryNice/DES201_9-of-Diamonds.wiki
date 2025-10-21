@@ -28,12 +28,12 @@ Faculties are based at a university or major cultural institution,  conducting S
 
 ## Notable Personnel
 
-* Mary Maya
+* [Mary Maya](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Telepathy)
 * (Psychokinesis)
 * (Reincarnation & mediumship)
-* Conrad Somner
+* [Conrad Somner](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Oneiromancy)
 * (Ethical spirit hacking)
 * (Exorcism)
-* Isobel Lyall
+* [Isobel Lyall](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Cryptozoology)
 
 
