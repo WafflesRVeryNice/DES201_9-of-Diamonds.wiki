@@ -1,4 +1,4 @@
-### Scottish Society for Paranormal Research (SSPR) Headquarters
+# Scottish Society for Paranormal Research (SSPR) Headquarters
 
 ## Location
 
