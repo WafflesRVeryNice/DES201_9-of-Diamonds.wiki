@@ -6,7 +6,7 @@
 
 ### Class Lore
 
-Isobel Lyall is the faculty head of cryptozoology at the Scottish Society for Paranormal Research. She joined the society several years after a violent encounter with an elusive supernatural creature, hoping that she could both use her experience with the paranormal to keep others safe, and to secretly utilise the SSPR's resources to determine what attacked her.
+Isobel Lyall is the faculty head of cryptozoology at the Scottish Society for Paranormal Research. She previously studied zoology at university, and during a field research project in the Trossachs she was attacked an elusive supernatural creature. Hoping that she could both use her experience with biology and the paranormal to keep others safe, and to secretly utilise their resources to determine what attacked her, she began working with the SSPR after graduating.
 
 ### Appearance
 
