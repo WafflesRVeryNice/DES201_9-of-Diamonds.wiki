@@ -1,5 +1,7 @@
 # Scottish Society for Paranormal Research (SSPR) Headquarters
 
+_Student work for DES201 Narrative Design._
+
 ## Location
 
 Dundee, Scotland
