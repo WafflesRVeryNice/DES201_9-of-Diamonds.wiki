@@ -20,6 +20,8 @@ Occupation | Faculty Head of Cryptozoology at SSPR <br>
 
 Isobel Lyall is the faculty head of cryptozoology at the Scottish Society for Paranormal Research. She previously studied zoology at university, and during a field research project in the Trossachs she was attacked an elusive supernatural creature. Hoping that she could both use her experience with biology and the paranormal to keep others safe, and to secretly utilise their resources to determine what attacked her, she began working with the SSPR after graduating.
 
+Since being attacked in the Trossachs, Isobel's sense of smell and hearing have both drastically improved. She denies that this is in any way related to the encounter, but takes care not to mention it to other members of the SSPR, especially those specialising in cryptozoology. She finds that it is beneficial for tracking cryptids during investigations. 
+
 ### Appearance
 
 Isobel has fair skin, grey eyes, and medium-length brown hair with a fringe. She has two scars across the lower left of her face, resulting from her encounter with the supernatural creature. She typically wears a blouse, a frilled tie-front cardigan, a midi skirt, and laced boots. 
