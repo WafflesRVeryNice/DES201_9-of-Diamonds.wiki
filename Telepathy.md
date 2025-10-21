@@ -2,6 +2,19 @@
 
 (Concept art to be added.)
 
+
+<br><br>
+Gender | Female <br>
+Species | Human <br>
+Status | Alive <br>
+Personal Details <br>
+Born | 29/06/1939 <br>
+Age | 31 <br>
+Height | 5'6" or 167cms <br>
+Hair | Black <br>
+Eyes | Brown <br>
+Occupation | Faculty Head of Telepathy at SSPR <br>
+
 ### Class lore
 
 Mary Maya is the faculty head of telepathy at the Scottish Society for Paranormal Research. She has had telepathic abilities since her early childhood, something she had to keep hidden for fear of judgement from her superstitious family until she began work as a librarian for the SSPR in her early 20s. The previous head of telepathy took notice of her abilities and invited her to work in the department as a full-time employee; from there, she eventually became faculty head herself.
