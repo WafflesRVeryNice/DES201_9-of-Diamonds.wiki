@@ -39,7 +39,7 @@ The SSPR's work (excluding field investigations) is typically carried out within
 
 ## Notable Personnel
 
-* [Mary Maya](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Telepathy)
+* [Mairi Maya](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Telepathy)
 * (Psychokinesis)
 * (Reincarnation & mediumship)
 * [Conrad Somner](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Oneiromancy)
