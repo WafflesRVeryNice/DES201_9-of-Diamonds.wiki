@@ -1,14 +1,8 @@
-## Anni Gov (Anetta Kiss Kazimieras)
+## Anni Gov (Anetta Kiss Kazimiera)
 
 **Name**
 
-Anni Gov is a chosen name that sounds like Anti Gov(ernment), also allows lower ranking memebers to call her "Gov"/"Guv"
-
-Anni's first name is Anetta (eastern eauropean)
-
-Kiss (surname) means little
-
-Kazimieras (surname) means peace destruction
+Anni Gov is a chosen name that sounds like Anti Gov(ernment), also allows lower ranking memebers to call her "Gov"/"Guv". Anni's first name is Anetta (eastern eauropean). Kiss means little. Kazimiera means destoyer of peace. This makes her name "Anetta Little Destoyer of Peace".
 
 <img width="250" height="250" alt="sketch of punk priest lady" src="https://github.com/user-attachments/assets/407f5916-babe-4c91-869a-58613997f333">
 
