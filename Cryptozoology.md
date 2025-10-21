@@ -4,6 +4,18 @@
 <img width="187" height="250" alt="cryptozoologistcropped" src="https://github.com/user-attachments/assets/7a64ec85-42ff-4d7d-8f0d-d09a96941632" />
 
 
+Gender | Female
+Species | Human
+Status | Alive
+Personal Details
+Born | 21/01/1943
+Age | 27
+Height | 5'8" or 180cms
+Hair | Brown
+Eyes | Grey
+Occupation | Faculty Head of Cryptozoology at SSPR
+
+
 ### Class Lore
 
 Isobel Lyall is the faculty head of cryptozoology at the Scottish Society for Paranormal Research. She previously studied zoology at university, and during a field research project in the Trossachs she was attacked an elusive supernatural creature. Hoping that she could both use her experience with biology and the paranormal to keep others safe, and to secretly utilise their resources to determine what attacked her, she began working with the SSPR after graduating.
