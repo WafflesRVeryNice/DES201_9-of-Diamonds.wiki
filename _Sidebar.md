@@ -4,7 +4,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;- [Player Character](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Player-Character)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;- [Telepathy](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Telepathy)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;- [Clairvoyance](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Clairvoyance)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;- [Psychokinesis](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Psychokinesis)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;- [Psychokinesis](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Psychokensis)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;- [Reincarnation and Mediumship](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Reincarnation-and-Mediumship)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;- [Oneiromancy](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Oneiromancy)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;- [Ethical Spirit Hacking](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Ethical-Spirit-Hacking)<br>
