@@ -11,15 +11,15 @@ A reserved and cautious individual, quick to scepticism of others’ true intent
 
 ### Biography
 
-###Background
+### Background
 Listed below are details about Mays’ childhood life and background, as well as the events prior to her joining the SSPR. From her time in the small village, to her move to a bigger city and then eventually doing missions investigations manifestations for the SSPR.
 
-###Early Life
+### Early Life
 Born on October 23rd 1949 in Stranraer, Scotland to Jack and Sandra Dalin. Growing up wasn’t anything different from the normal rural village life. Attended school through early years where she largely kept to herself with little to no friends, until her third year of high school, at which point she grew tired of her surroundings and the village life and had moved to a big city, that being Glasgow. Once in Glasgow she had a part time job in a convenience store.
 She worked this job and maintained her small apartment until one day having her awakening moment that caught the attention of the SSPR. At which point they made contact with her and brought her to their facilities for review and assignment to a specific branch. Once the SSPR had accessed her, they determined that her awakening showcased that she has potential within the Ethical Spirit Hacking Facility, to which they appointed her there. As well as details about her future after the events of the game and her time at the SSPR.
 
 
-###Current
+### Current
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam convallis luctus turpis vel blandit.
 
 Event 1 (if any)
@@ -32,45 +32,45 @@ Main article: Insert event 2 link here
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam convallis luctus turpis vel blandit.
 
-###Future
+### Future
 Mays’ plans for the future, which if nothing goes wrong will come to pass, is to have an early retirement in her thirties, where she finds a quiet place to settle down and be unbothered both by society and the SSPR, though not to say she wouldn’t lend a helping hand if she felt the situation desperately needed her. Settling down with a boyfriend who she can trust and comfortably live with which would end up turning out to be Yu, the doctor she meets on a past mission, and eventually having a son with him. Where she then focuses on raising their son and living a quiet, undisturbed life. 
 
-###Relationships
+### Relationships
 
 There are few people close enough to May to have an actual relationship with her, however there are some notable cases such as:
 
-###With Jack and Sandra Dalin
+### With Jack and Sandra Dalin
 Her relationship with her parents is rather simple, only really keeping in contact with them every couple of months when they had came to visit her. She does care for them but ultimately prefers to keep her life and theirs separate both because she desires independence and not to have them try to micromanage or judge her choices. But also to keep them and her work with the SSPR separate, as to not accidentally bring anything unwanted their way. The desire for independence largely stems from the time she spent with her father, who could be described in a similar way. This instilled in her the need to do things herself, and the ability to do so. Though this leads to occasional arguments with her mother, who feels like May is too distant and is avoiding them. Wishing her daughter would entrust them more and be more open and vulnerable.
 
-###With Yu
+### With Yu
 While working on a mission during her second year under the SSPR supervision, she was dispatched to a hospital where a manifestation was believed to be present at. While there she met a Japanese man who had moved to Scotland and was a part of the hospital staff as a doctor. Though she didn’t think much of him at the time, she to the surprise of others kept in contact with the man, and would be one of the few people she’d say she wholeheartedly trusts and would call a friend, and though she’d never openly admit it would be someone she could see herself with in the future. They have occasional meet ups to catch up and talk, when neither are too busy with their respective jobs.
 
-###Skills and Abilities
+### Skills and Abilities
 
 As a member of the Ethical Spirit Hacking Facility she’s well versed and capable in all matters Spirit Hacking. The main points of her speciality are as listed below:
 - Inner Strength - Able to channel her inner strength to withstand things others would find crushing and keep pushing onwards.
 - Clearing Negativity - Can clear any negative energy lingering around herself, or others, and to an extent heal past wounds, mainly of the soul, but with the help of tools it can apply to physical wounds.
 - Enhance Intuition - When focusing, she can enhance her natural intuition as she connects deeper with her spirit and her surroundings, giving her   intuition a boost.
 
-###Notable Items
+### Notable Items
 
 The Facility for Ethical Spirit Hacking has provided her with a few items to aid within her field. These items are:
 - Pouches filled with ‘sacred’ herbs used to boost the powers she possesses to cleanse negative, even allowing her to heal some physical wounds that have long persisted.
 - Holy cross necklace - Despite most roots for Spirit Hacking coming from Shamanic origins, many within the facility see value within Christian methods of dealing with the spirit and warding off evil. As such, she wears one around her neck at all times as a means of protection.
 
-###Likes
+### Likes
 
 - Smoke break during and after missions
 - Rock’n’Roll music
 - Home cooked meals
 
-###Dislikes
+### Dislikes
 
 - Social Gatherings
 - Being told how to live her life
 - Visiting her home town
 
-Trivia
+### Trivia
 Below is some trivia or fun facts about May Dalin:
 - One such meaning of her family name, Dalin, is “Beloved gift from god”.
 - The cigarette brand “Embassy” is her favourite and personal choice of cigarettes.
