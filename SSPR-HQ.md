@@ -43,7 +43,7 @@ The SSPR's work (excluding field investigations) is typically carried out within
 * (Psychokinesis)
 * (Reincarnation & mediumship)
 * [Conrad Somner](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Oneiromancy)
-* (Ethical spirit hacking)
+* [May Dalin](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Ethical-Spirit-Hacking)
 * (Exorcism)
 * [Isobel Lyall](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Cryptozoology)
 
