@@ -1,4 +1,14 @@
-## Character (name TBD)
+## Anni Gov (Anetta Kiss Kazimieras)
+
+**Name**
+
+Anni Gov is a chosen name that sounds like Anti Gov(ernment), also allows lower ranking memebers to call her "Gov"/"Guv"
+
+Anni's first name is Anetta (eastern eauropean)
+
+Kiss (surname) means little
+
+Kazimieras (surname) means peace destruction
 
 <img width="250" height="250" alt="sketch of punk priest lady" src="https://github.com/user-attachments/assets/407f5916-babe-4c91-869a-58613997f333">
 
@@ -21,3 +31,13 @@ The Jesus Fan Club [also idk if I'll keep this]
 Order of the Worshipers of Christ (rivals of The Jesus Fan Club)
 
 St Reed's Church of the Unholy (they belive god is evil)
+
+### Misc (not cannon)
+
+**Extra names**
+
+Krists, Kristers & Kristap (surname) mean follower, diciple & bearer of christ
+
+Gustavs (surname) means staff of the gods
+
+Bendiks (surname) means blessed one
