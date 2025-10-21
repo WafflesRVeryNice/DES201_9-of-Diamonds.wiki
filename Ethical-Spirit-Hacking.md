@@ -74,7 +74,7 @@ The Facility for Ethical Spirit Hacking has provided her with a few items to aid
 Below is some trivia or fun facts about May Dalin:
 - One such meaning of her family name, Dalin, is “Beloved gift from god”.
 - The cigarette brand “Embassy” is her favourite and personal choice of cigarettes.
-- Her favourite song is “The Ace of Spades” by Motorhead, which while typically referred to as a heavy metal band is actually a fusion of metal and different styles of rock such as punk rock and heavy rock.
+- Her favourite song is “Paranoid”  by Black Sabbath, while a metal song it has a lot of roots with hard rock and incorporates some elements of psychedelic rock
 
 
 <html>
