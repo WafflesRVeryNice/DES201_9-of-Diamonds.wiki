@@ -10,7 +10,7 @@ Status | Alive <br>
 Personal Details <br>
 Born | 21/01/1943 <br>
 Age | 27 <br>
-Height | 5'8" or 180cms <br>
+Height | 5'8" or 172cms <br>
 Hair | Brown <br>
 Eyes | Grey <br>
 Occupation | Faculty Head of Cryptozoology at SSPR <br>
