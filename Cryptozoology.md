@@ -6,7 +6,7 @@
 
 ### Class Lore
 
-Isobel Lyall is the faculty head of cryptozoology at the Scottish Society for Paranormal Research. She joined the society several years after a violent encounter with an elusive supernatural creature, hoping that she could both use her experience with the paranormal to help others and utilise the SSPR's resources to determine what attacked her.
+Isobel Lyall is the faculty head of cryptozoology at the Scottish Society for Paranormal Research. She joined the society several years after a violent encounter with an elusive supernatural creature, hoping that she could both use her experience with the paranormal to keep others safe and utilise the SSPR's resources to determine what attacked her.
 
 Isobel has fair skin, grey eyes, and medium-length brown hair with a fringe. She has two scars across the lower left of her face, resulting from her encounter with the supernatural creature. She typically wears a blouse, a frilled tie-front cardigan, a midi skirt, and laced boots. 
 
