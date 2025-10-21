@@ -95,7 +95,7 @@ May Dalin
 --
  
   |  
-<img width="515" height="843" alt="undefined" src="https://github.com/user-attachments/assets/811b6c57-54da-4db2-8279-342f4e09d8a3" />
+<img width="150" height="300" alt="undefined" src="https://github.com/user-attachments/assets/811b6c57-54da-4db2-8279-342f4e09d8a3" />
 
 Gender | Female
 Species | Human
