@@ -44,7 +44,7 @@ The SSPR's work (excluding field investigations) is typically carried out within
 * (Reincarnation & mediumship)
 * [Conrad Somner](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Oneiromancy)
 * [May Dalin](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Ethical-Spirit-Hacking)
-* (Exorcism)
+* [Anni Gov (Anetta Kiss Kazimiera)](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Exorcism)
 * [Isobel Lyall](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Cryptozoology)
 
 
