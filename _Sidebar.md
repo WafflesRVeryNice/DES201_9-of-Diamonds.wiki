@@ -9,6 +9,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;- [Oneiromancy](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Oneiromancy)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;- [Ethical Spirit Hacking](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Ethical-Spirit-Hacking)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;- [Exorcism](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Exorcism)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;- [Cryptozoology](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Cryptozoology)<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;- [Cryptozoology](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Cryptozoology)<br>
 
 \> [Locations](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Locations)<br>
