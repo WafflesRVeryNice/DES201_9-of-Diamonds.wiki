@@ -8,6 +8,8 @@ Dundee, Scotland
 
 ## History
 
+*(not orginal work)*
+
 The SSPR was founded in 1917 by the Emeritus Professor of Astronomy Yore Eihcra. Eichra studied the psi hypothesis: the claim that "psychic  functioning is considerably more extensive and controllable than its  seemingly modest experimental manifestations suggest, so much so that it  might even play a pervasive role in everyday affairs and operate on a  large scale." However through his research, he found the hypothesis not  only to be true, but stumbled upon much more troubling phenomena. Eichra  founded the society to respond to two needs:
 
 * To provide students of his night-class "An Introduction to  Paranormal Research" with further opportunities to learn about the  paranormal and the 'psi hypothesis'.
@@ -19,6 +21,8 @@ The SSPR in its modern form strives to counter all manner of  malevolent entitie
 The less the general public believe in the reality of the  supernatural, the more this indicates the success of the SSPR - or so  its members believe (following some interpretations of the psi  hypothesis, the more people who believe, the more manifestations). In  this twisting world of half-truths glimpsed in dark mirrors, there are  many interpretations of the reality of the SSPR.
 
 ## Faculties
+
+*(not original work)*
 
 SSPR members have responded over the years to hundreds of calls to  investigate possible paranormal phenomena and spent many an hour in the  dark on ‘vigils’ – on site investigations into alleged haunted  locations. Most of this is a complete waste of time.
 However, if it is determined that the threat is genuine, it may be  necessary to call for a Gifted member of the SSPR to help. Such members  manifest various forms of the psi hypothesis, and are loosely organised  into one of the Faculties of the society. These include:
