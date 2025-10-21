@@ -3,7 +3,7 @@
 
 <img width="187" height="250" alt="cryptozoologistcropped" src="https://github.com/user-attachments/assets/7a64ec85-42ff-4d7d-8f0d-d09a96941632" />
 
-
+<br><br>
 Gender | Female <br>
 Species | Human <br>
 Status | Alive <br>
