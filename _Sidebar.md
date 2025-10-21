@@ -12,8 +12,10 @@
 &nbsp;&nbsp;&nbsp;&nbsp;- [Cryptozoology](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Cryptozoology)<br>
 
 \> [Additional Characters](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Additional-Characters)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;- [(Inheritor of haunted house)](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Inheritor)<br>
 
 \> [Locations](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Locations)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;- [SSPR Headquarters](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/SSPR-HQ)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;- [(Haunted house)](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/House)<br>
 
 \> [Items](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Items)<br>
