@@ -14,7 +14,7 @@ Isobel has fair skin, grey eyes, and medium-length brown hair with a fringe. She
 
 ### Personality
 
-She is a fairly nervous and secretive person, but is collaborative when necessary and has the best interests of others at heart. She is somewhat disorganised and often becomes absorbed by particular aspects of her work, ending up researching them for longer than necessary, much to the annoyance of those working alongside her.
+She is a fairly nervous and grave person, but is collaborative when necessary and has the best interests of others at heart. She is somewhat disorganised and often becomes absorbed by particular aspects of her work, ending up researching them for longer than necessary, much to the annoyance of those working alongside her.
 
 
 
