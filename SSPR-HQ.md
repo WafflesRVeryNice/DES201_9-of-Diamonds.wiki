@@ -16,7 +16,7 @@ The society has hosted many renowned international speakers on  paranormal pheno
 The SSPR in its modern form strives to counter all manner of  malevolent entities or Manifestations, ancient and perilous Objects of  Power, and twisted secret societies which manipulate, haunt and hunt in  secret. Such threats can be very dangerous, but the SSPR's many years of  study and access to ancient knowledge (particularly through its Special  Collections at various universities, museums and libraries) gives its  members the edge. Behind many a historical event, folk tale or haunted  locale is a completed SSPR mission to thwart or contain a supernatural  threat. Or so its members believe.
 The less the general public believe in the reality of the  supernatural, the more this indicates the success of the SSPR - or so  its members believe (following some interpretations of the psi  hypothesis, the more people who believe, the more manifestations). In  this twisting world of half-truths glimpsed in dark mirrors, there are  many interpretations of the reality of the SSPR.
 
-**Faculties**
+## Faculties
 
 SSPR members have responded over the years to hundreds of calls to  investigate possible paranormal phenomena and spent many an hour in the  dark on ‘vigils’ – on site investigations into alleged haunted  locations. Most of this is a complete waste of time.
 However, if it is determined that the threat is genuine, it may be  necessary to call for a Gifted member of the SSPR to help. Such members  manifest various forms of the psi hypothesis, and are loosely organised  into one of the Faculties of the society. These include:
