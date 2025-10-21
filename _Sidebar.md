@@ -11,5 +11,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;- [Exorcism](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Exorcism)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;- [Cryptozoology](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Cryptozoology)<br>
 
+\> [Additional Characters](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Additional-Characters)<br>
+
 \> [Locations](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Locations)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;- [SSPR Headquarters](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/SSPR-HQ)<br>
+
+\> [Items](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Items)<br>
