@@ -16,7 +16,7 @@
 
 \> [Locations](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Locations)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;- [SSPR Headquarters](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/SSPR-HQ)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;- [Cuirn House](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Cuirn-House)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;- [Brigid House](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Brigid-House)<br>
 
 \> [Items](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Items)<br>
 
