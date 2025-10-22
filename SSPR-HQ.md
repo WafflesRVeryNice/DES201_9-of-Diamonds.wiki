@@ -4,7 +4,7 @@ _Student work for DES201 Narrative Design._
 
 ## Location
 
-Dundee, Scotland
+The Gowdie Research Institute, Dundee, Scotland
 
 ## History
 
@@ -30,7 +30,7 @@ Faculty of Telepathy, Faculty of Clairvoyance, Faculty of  Psychokinesis, Facult
 
 Each Faculty has its own internal politics and petty rivalries. They  do not always play nice with others, although it may be necessary to  call on Gifted members of another Faculty to deal with a specific  threat. Gifted individuals are very rare among the general populace, and  comprise only about 10% of the Society itself. Gifted members of the  SSPR tend to be loners outside of rare Faculty meetings, as their  abilities can be volatile and lead them to shun society.
 
-Faculties are based at a university or major cultural institution,  conducting SSPR missions by night while juggling regular academic or  curatorial activities (as students or staff) by day. While the  leadership of Faculties tend to be scholars, this is not invariably the  case. Often other staff - IT, janitors, security, librarians - are more  influential and Gifted. As psi abilities tend to fade with age, it is  often students who are the most active Gifted members of the SSPR. Small  towns and villages usually have at least one member inducted into the  SSPR, ready to call for aid from a Faculty should the need arise.
+Faculties are based at The Gowdie Research Institute, conducting SSPR missions by night while juggling regular academic or  curatorial activities (as students or staff) by day. While the  leadership of Faculties tend to be scholars, this is not invariably the  case. Often other staff - IT, janitors, security, librarians - are more  influential and Gifted. As psi abilities tend to fade with age, it is  often students who are the most active Gifted members of the SSPR. Small  towns and villages usually have at least one member inducted into the  SSPR, ready to call for aid from a Faculty should the need arise.
 
 
 ## Facilities
