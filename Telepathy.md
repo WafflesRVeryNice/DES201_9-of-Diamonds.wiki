@@ -1,8 +1,6 @@
 ### Mairi Maya
 
-
-<img width="187" height="250" alt="mairimayacropped" src="https://github.com/user-attachments/assets/db7a6f12-3ae1-46a7-891e-b78ef4738518" />
-
+<img width="374" height="500" alt="mairimayacropped" src="https://github.com/user-attachments/assets/c8f8f185-f781-4f6b-824d-268f9cbbc255" />
 
 <br><br>
 Gender | Female <br>
