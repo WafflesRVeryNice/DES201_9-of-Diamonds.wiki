@@ -1,7 +1,6 @@
 ### Isobel Lyall
 
-
-<img width="187" height="250" alt="cryptozoologistcropped" src="https://github.com/user-attachments/assets/7a64ec85-42ff-4d7d-8f0d-d09a96941632" />
+<img width="374" height="500" alt="cryptozoologistcropped" src="https://github.com/user-attachments/assets/af04c8e4-295f-4719-bf2d-b27c04352a57" />
 
 <br><br>
 Gender | Female <br>
