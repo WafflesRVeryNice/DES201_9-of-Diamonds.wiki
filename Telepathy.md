@@ -1,6 +1,7 @@
 ### Mairi Maya
 
-(Concept art to be added.)
+
+<img width="187" height="250" alt="mairimayacropped" src="https://github.com/user-attachments/assets/db7a6f12-3ae1-46a7-891e-b78ef4738518" />
 
 
 <br><br>
@@ -27,7 +28,7 @@ Mairi is outgoing, cheerful, and usually kind, but she is used to working alone 
 
 ### Appearance
 
-
+Mary has brown skin, brown eyes, and medium-length curly black hair. She typically wears glasses, a blouse, a tie, a waistcoat, an above-knee skirt, and heeled shoes. 
 
 **Skills and Abilities**
 
