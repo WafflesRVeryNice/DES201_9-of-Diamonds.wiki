@@ -26,6 +26,8 @@ Order of the Worshipers of Christ (rivals of The Jesus Fan Club)
 
 St Reed's Church of the Unholy (they belive god is evil)
 
+The Reformed Suicide Cultists
+
 ### Misc (not cannon)
 
 **Extra names**
