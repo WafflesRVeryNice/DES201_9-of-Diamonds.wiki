@@ -40,7 +40,7 @@ The SSPR's work (excluding field investigations) is typically carried out within
 ## Notable Personnel
 
 * [Mairi Maya](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Telepathy)
-* (Clairvoyance)
+* [James Douglas](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Clairvoyance)
 * [Anthony Forbes](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Psychokinesis)
 * (Reincarnation & mediumship)
 * [Conrad Somner](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Oneiromancy)
