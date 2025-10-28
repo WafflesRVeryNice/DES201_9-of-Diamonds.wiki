@@ -41,7 +41,7 @@ The SSPR's work (excluding field investigations) is typically carried out within
 
 * [Mairi Maya](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Telepathy)
 * [James Douglas](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Clairvoyance)
-* [Anthony Forbes](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Psychokinesis)
+* [Anthony Forbes](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Psychokensis)
 * (Reincarnation & mediumship)
 * [Conrad Somner](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Oneiromancy)
 * [May Dalin](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Ethical-Spirit-Hacking)
