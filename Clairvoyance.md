@@ -122,7 +122,7 @@ Age | 29
 <br>
 Height | 5’11 or 180cms
 <br>
-Hair | Brown hair
+Hair | Reddish-Purple dyed hair
 <br>
 Eyes | Blue eyes
 <br>
