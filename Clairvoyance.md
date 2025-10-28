@@ -102,24 +102,42 @@
 </ul>
 <br>
 Character Name | James Douglas
+<br>
 -- | --
 Insert photo here |  
+<br>
 Gender | Male
+<br>
 Species | Human
+<br>
 Status | Alive
+<br>
 Personal Details |  
+<br>
 Born | 12/03/1941
+<br>
 Died | N/A
+<br>
 Age | 29
+<br>
 Height | 5’11 or 180cms
+<br>
 Hair | Brown hair
+<br>
 Eyes | Blue eyes
+<br>
 Occupation | SSPR Clairvoyance member
+<br>
 Parents | David and Fiona Douglas.
+<br>
 Spouse | N/A
+<br>
 Personality Types |  
+<br>
 Alignment | Lawful Good
+<br>
 MBTI | ENFJ
+<br>
 Enneagram | 2w3
 
 
