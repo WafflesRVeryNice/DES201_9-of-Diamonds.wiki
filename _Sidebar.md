@@ -20,4 +20,4 @@
 
 \> [Items](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Items)<br>
 
-\> [(The haunting)](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Haunting)<br>
+\> [The Sluagh](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/the-sluagh)<br>
