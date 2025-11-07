@@ -12,12 +12,13 @@ The Sluagh typically appears as a dark, shadowy mass with no distinct outline. T
 
 ## Other Identifiers
 
-The presence of the Sluagh can be indicated by:
+### The presence of the Sluagh can be indicated by:
 
 * Blood-like markings left on rocks and stones, known as ‘Fuil nan sluagh’
 * Sudden gusts of wind, which can occur even indoors
 
-Surviving victims of the Sluagh often suffer from:
+
+### Surviving victims of the Sluagh often suffer from:
 
 * Exhaustion
 * Confusion
