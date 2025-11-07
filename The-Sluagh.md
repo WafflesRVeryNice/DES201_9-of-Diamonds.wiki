@@ -4,7 +4,7 @@ The Sluagh consists of the restless souls of individuals who died and did not re
 
 ## The Brigid House Sluagh
 
-The Sluagh inhabiting Brigid House is made up of the souls of the individuals killed in the 1600s kirk fire that occurred on the land Brigid House now stands on, as their bodies were never recovered and therefore never given proper burials. 
+The Sluagh inhabiting [Brigid House](https://github.com/WafflesRVeryNice/DES201_9-of-Diamonds/wiki/Brigid-House) is made up of the souls of the individuals killed in the 1600s kirk fire that occurred on the land Brigid House now stands on, as their bodies were never recovered and therefore never given proper burials. 
 
 ## Appearance
 
