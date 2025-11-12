@@ -104,7 +104,7 @@
 Character Name | James Douglas
 <br>
 -- | --
-Insert photo here |  
+<img width="150" height="300" alt="image" src="https://github.com/user-attachments/assets/1c59027c-d3ab-4390-925f-c8756aa72c6b" />
 <br>
 Gender | Male
 <br>
