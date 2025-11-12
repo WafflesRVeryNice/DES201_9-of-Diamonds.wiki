@@ -77,7 +77,7 @@ Some trivia about Lily Mackenzie is:
 Lily Mackenzie
 --
 <br>
-<img width="150" height="300" alt="image" src="https://github.com/user-attachments/assets/edce82ba-a7ef-4661-9320-61149e56997f" />
+<img width="200" height="300" alt="image" src="https://github.com/user-attachments/assets/edce82ba-a7ef-4661-9320-61149e56997f" />
 <br>  
 Gender | Female
 <br> 
