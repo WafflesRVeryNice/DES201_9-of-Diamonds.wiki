@@ -21,7 +21,7 @@
 <p>One such way that he sought to interact with and socialise with his peers was by trying to read their futures once his awakening had occurred, claiming to be able to accurately predict their futures and future events. Naturally this worked to generate interest and communication with others, but once again due to his outspoken nature and way of putting things. Alongside some not liking the futures they were told, led to another divide on opinions towards him. These actions did also eventually catch the attention of the SSPR who then approached him and after evaluation determined him to actually be capable of clairvoyance, at which point he was entered into their ranks where he has remained since working for them.</p>
 
 <br>
-<p><strong>Current</strong></p>
+<h2><strong>Current</strong></h2>
 <br>
 <p>Now During the current events of the game he is dispatched to the Brigid House alongside other faculties to tackle a reported manifestation, due to the unknown nature of the manifestation each faculty sent a member to handle it. Once there the conclusion was it would be best to split off into several groups, leaving James to be grouped up with the Ethical Spirit Hacking divisions May, and the Reincarnation and Mediumship divisions Lily. </p>
 <br>
