@@ -23,17 +23,9 @@
 <br>
 <p><strong>Current</strong></p>
 <br>
-<p><strong>Event 1 (if any)</strong></p>
+<p>Now During the current events of the game he is dispatched to the Brigid House alongside other faculties to tackle a reported manifestation, due to the unknown nature of the manifestation each faculty sent a member to handle it. Once there the conclusion was it would be best to split off into several groups, leaving James to be grouped up with the Ethical Spirit Hacking divisions May, and the Reincarnation and Mediumship divisions Lily. </p>
 <br>
-<p><em>Main article: Insert event 1 link here</em></p>
-<br>
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam convallis luctus turpis vel blandit.</p>
-<br>
-<p><strong>Event 2 (if any)</strong></p>
-<br>
-<p><em>Main article: Insert event 2 link here</em></p>
-<br>
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam convallis luctus turpis vel blandit.</p>
+<p>With their help James has to work hard to discover the source of the Manifestation, the Slaugh, and handle it accordingly. Now, depending on not only his but his allies effectiveness either goes incredibly smoothly for James, or leaves him worse for wear. It's up to him and the others to achieve the best possible outcome in this scenario for everyone involved. But is he up for the task?
 <br>
 <h2><strong>Future</strong></h2>
 <br>
