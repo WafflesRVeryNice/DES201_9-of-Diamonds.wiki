@@ -20,17 +20,11 @@ She worked this job and maintained her small apartment until one day having her 
 
 
 ### Current
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam convallis luctus turpis vel blandit.
 
-Event 1 (if any)
-Main article: Insert event 1 link here
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam convallis luctus turpis vel blandit.
+Now During the current events of the game she is dispatched to the Brigid House alongside other faculties to tackle a reported manifestation, due to the unknown nature of the manifestation each faculty sent a member to handle it. Once there the conclusion was it would be best to split off into several groups, leaving James to be grouped up with the Clairvoyance divisions James, and the Reincarnation and Mediumship divisions Lily.
 
-Event 2 (if any)
-Main article: Insert event 2 link here
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam convallis luctus turpis vel blandit.
+She wishes to quickly wrap up the job and return back to base, which this plan entirely depends on her ability to play nice with the others as well as their competency. Will she manage to wrap things up quick and smoothly? Or will things be more difficult than she anticipated?
 
 ### Future
 Mays’ plans for the future, which if nothing goes wrong will come to pass, is to have an early retirement in her thirties, where she finds a quiet place to settle down and be unbothered both by society and the SSPR, though not to say she wouldn’t lend a helping hand if she felt the situation desperately needed her. Settling down with a boyfriend who she can trust and comfortably live with which would end up turning out to be Yu, the doctor she meets on a past mission, and eventually having a son with him. Where she then focuses on raising their son and living a quiet, undisturbed life. 
