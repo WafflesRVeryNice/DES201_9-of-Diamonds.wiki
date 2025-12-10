@@ -1,6 +1,6 @@
 ### Conrad Somner
 
-(Concept art to be added.)
+<img width="374" height="500" alt="conradsomner" src="https://github.com/user-attachments/assets/182fd6b3-019a-41cf-b9b4-7ab719f813ba" />
 
 <br><br>
 Gender | Male <br>
@@ -10,8 +10,8 @@ Personal Details <br>
 Born | 26/02/1947 <br>
 Age | 23 <br>
 Height | 5'7" or 170cms <br>
-Hair | <br>
-Eyes | <br>
+Hair | Black
+Eyes | Blue
 Occupation | Security Guard and Assistant Investigator for the Faculty of Oneiromancy at SSPR <br>
 
 ### Class Lore
