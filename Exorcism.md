@@ -8,7 +8,7 @@ Anni Gov is a chosen name that sounds like Anti Gov(ernment), also allows lower 
 
 first sketch of the character and general vibe check for the style
 
-**Context**
+#### **Context**
 
 Anni is a high ranking member of the Votary Protectorate of Creation.
 
@@ -16,7 +16,7 @@ Her society believes in the singularity of god, they believe jesus was god. They
 
 This society believes gay people are glitches because of their non-reproductive nature, bi people are seen as conditionally straight (same sex attraction is not an issue, it's the lack of procreation). They are also against altering your body in a way that causes infertility.
 
-**Character**
+#### **Character**
 
 She is lesbian (closeted) and she believes (like fellow society members) that, that is a glitch, she feels the need to rid the world of other glitches to compensate for her own nature.
 
