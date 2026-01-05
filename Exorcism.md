@@ -32,9 +32,9 @@ Deranged Zealots ("The Zealots" or "The Deranged")
 
 Church of the Blessed Head Cases ("The Loonies")
 
-Sisterhood of the Dirty Nuns [maybe rename?]
+Sisterhood of the Dirty Nuns
 
-The Jesus Fan Club [also idk if I'll keep this]
+The Jesus Fan Club
 
 Order of the Worshipers of Christ (rivals of The Jesus Fan Club)
 
